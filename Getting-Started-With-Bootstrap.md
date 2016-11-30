@@ -1,4 +1,4 @@
-# Bootstrap
+``# Bootstrap
 
 For a more descriptive guide on how to install bootstrap follow the link [here](http://getbootstrap.com/getting-started/).
 
@@ -24,7 +24,7 @@ Bootstrap's package.json contains some additional metadata under the following k
 `$ composer require twbs/bootstrap`
 
 * Once downloaded unzip the folder to view the structure which should look something like this:
-`bootstrap/
+bootstrap/
 ├── css/
 │   ├── bootstrap.css
 │   ├── bootstrap.css.map
@@ -42,4 +42,4 @@ Bootstrap's package.json contains some additional metadata under the following k
     ├── glyphicons-halflings-regular.svg
     ├── glyphicons-halflings-regular.ttf
     ├── glyphicons-halflings-regular.woff
-    └── glyphicons-halflings-regular.woff2`
+    └── glyphicons-halflings-regular.woff2
