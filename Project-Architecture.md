@@ -1,3 +1,3 @@
 # Project Architecture
 
-[![Architecture.png](https://s22.postimg.org/hhwzy9zk1/Architecture.png)](https://postimg.org/image/hhwzy9zjx/)
+[![Architecture.png](https://s21.postimg.org/yn3avt20n/Architecture.png)](https://postimg.org/image/rjvfg6wkz/)
