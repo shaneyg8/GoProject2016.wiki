@@ -1,4 +1,4 @@
-``# Bootstrap
+# Bootstrap
 
 For a more descriptive guide on how to install bootstrap follow the link [here](http://getbootstrap.com/getting-started/).
 
@@ -25,21 +25,39 @@ Bootstrap's package.json contains some additional metadata under the following k
 
 * Once downloaded unzip the folder to view the structure which should look something like this:
 bootstrap/
+
 ├── css/
+
 │   ├── bootstrap.css
+
 │   ├── bootstrap.css.map
+
 │   ├── bootstrap.min.css
+
 │   ├── bootstrap.min.css.map
+
 │   ├── bootstrap-theme.css
+
 │   ├── bootstrap-theme.css.map
+
 │   ├── bootstrap-theme.min.css
+
 │   └── bootstrap-theme.min.css.map
+
 ├── js/
+
 │   ├── bootstrap.js
+
 │   └── bootstrap.min.js
+
 └── fonts/
+
     ├── glyphicons-halflings-regular.eot
+
     ├── glyphicons-halflings-regular.svg
+
     ├── glyphicons-halflings-regular.ttf
+
     ├── glyphicons-halflings-regular.woff
+
     └── glyphicons-halflings-regular.woff2
