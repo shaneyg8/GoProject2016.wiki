@@ -2,10 +2,12 @@
 
 For a more descriptive guide on how to install bootstrap follow the link [here](http://getbootstrap.com/getting-started/).
 
-* Installing with bower 
+* Installing with bower:
+ 
 `$ bower install bootstrap`
 
-* Installing with npm
+* Installing with npm:
+
 `$ npm install bootstrap@3`
 
 Taken from the bootstrap getting started page which can be clicked on the link above :
