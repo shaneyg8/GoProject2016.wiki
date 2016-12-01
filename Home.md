@@ -4,11 +4,12 @@ A simple ToDo List web application using Golang and HTML. In this application yo
 
 #Contents
 ##Home
-##[2. Project Planning](https://github.com/shaneyg8/GoProject2016/wiki/2.-Project-Planning)
-##[3. Setting Up Go & Macaron](https://github.com/shaneyg8/GoProject2016/wiki/3.-Setting-Up-Go-&-Macaron)
-##[4. Getting Started With Bootstrap](https://github.com/shaneyg8/GoProject2016/wiki/4.-Getting-Started-With-Bootstrap)
-##[5. MongoDB](https://github.com/shaneyg8/GoProject2016/wiki/5.-MongoDB)
-##[6. Project Architecture](https://github.com/shaneyg8/GoProject2016/wiki/6.-Project-Architecture)
-##[7. Templates](https://github.com/shaneyg8/GoProject2016/wiki/7-.-Templates)
-##[8. Issues](https://github.com/shaneyg8/GoProject2016/wiki/8.-Issues)
-##[9. Conclusion](https://github.com/shaneyg8/GoProject2016/wiki/9.-Conclusion)
+##[02. Project Planning](https://github.com/shaneyg8/GoProject2016/wiki/2.-Project-Planning)
+##[03. Setting Up Go & Macaron](https://github.com/shaneyg8/GoProject2016/wiki/3.-Setting-Up-Go-&-Macaron)
+##[04. Getting Started With Bootstrap](https://github.com/shaneyg8/GoProject2016/wiki/4.-Getting-Started-With-Bootstrap)
+##[05. MongoDB](https://github.com/shaneyg8/GoProject2016/wiki/5.-MongoDB)
+##[06. Project Architecture](https://github.com/shaneyg8/GoProject2016/wiki/6.-Project-Architecture)
+##[07. Templates](https://github.com/shaneyg8/GoProject2016/wiki/7-.-Templates)
+##[08. Issues](https://github.com/shaneyg8/GoProject2016/wiki/8.-Issues)
+##[09. Conclusion](https://github.com/shaneyg8/GoProject2016/wiki/9.-Conclusion)
+##[10. References](https://github.com/shaneyg8/GoProject2016/wiki/10.-References)
